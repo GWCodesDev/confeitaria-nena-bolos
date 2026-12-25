@@ -41,4 +41,4 @@ Este projeto também está dentro do meu [portfólio](https://gwcodes.com.br).
 
 ## Autor
 
-Gabriel William · [Portfólio](https://gwcodes.com.br) · [LinkedIn](https://www.linkedin.com/in/gabriel-william7/)
+Gabriel William · [Portfólio](https://gwcodes.com.br) · [LinkedIn](https://www.linkedin.com/in/gwcodes/)
